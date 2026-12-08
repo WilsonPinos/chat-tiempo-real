@@ -1,0 +1,27 @@
+PRUEBAS DE CONTRATO REST + SOCKET.IO
+Fecha: 2026-12-08
+Backend: http://localhost:3000
+Base de datos: PostgreSQL (chat_db)
+
+Resultado de la prueba automatizada:
+
+PASS  Health del backend
+PASS  Registro de usuario Ana
+PASS  Registro de usuario Luis
+PASS  Registro de tercer usuario
+PASS  GET /api/users devuelve { users }
+PASS  POST /api/conversations devuelve { conversation }
+PASS  Luis ve la conversacion en su lista
+PASS  Conexion Socket.IO autenticada de Ana y Luis
+PASS  message:send confirma y guarda el mensaje
+PASS  Luis recibe message:new sin recargar
+PASS  POST REST de mensaje
+PASS  Socket.IO entrega a Ana un mensaje enviado por REST
+PASS  Historial REST persistente y sin duplicados
+PASS  Tercero ajeno recibe 403 al leer
+PASS  Tercero ajeno recibe 403 al escribir
+PASS  El mensaje del tercero no se guardo
+PASS  Socket.IO rechaza un token invalido
+PASS  Socket.IO rechaza un mensaje vacio
+
+TODO OK: 18 comprobaciones correctas, 0 fallos.

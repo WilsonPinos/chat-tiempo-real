@@ -1,0 +1,17 @@
+﻿PRUEBA DE ACCESO CON UN TERCER USUARIO AJENO
+Fecha: 2026-11-10 17:01:10
+Conversacion: [ID_CONVERSACION]
+
+GET /api/conversations/[ID_CONVERSACION]/messages
+---
+{"error":"No perteneces a esta conversaci├│n"}
+HTTP 403
+
+POST /api/conversations/[ID_CONVERSACION]/messages
+Body: {"content":"Este mensaje no debe guardarse"}
+---
+{"error":"No perteneces a esta conversaci├│n"}
+HTTP 403
+
+Verificacion con el token de Ana: el mensaje del tercero NO aparece en el historial (correcto).
+
